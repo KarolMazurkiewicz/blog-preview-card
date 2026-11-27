@@ -1,0 +1,173 @@
+/* Przypisane kolory do zmienncyh (VAR) w CSS */
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+}
+
+/* Importowanie fontów z plików lokalnych */
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/Figtree-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-display: swap;
+}
+
+/* Resetowanie box-sizing dla wszystkich elementów i pseudo-elementów */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Sekcja body */
+body {
+  background-color: var(--yellow);
+  font-family: "Figtree", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  margin: 0;
+}
+
+/* Sekcja main */
+main {
+  background-color: var(--white);
+  width: 100%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid var(--gray-950);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 0 var(--gray-950);
+}
+
+/* Sekcja image */
+.image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+/*Cała klasa learning, która zawiera paragraf category*/
+.learning {
+  align-self: flex-start;
+  padding-top: 5px;
+  margin-top: 15px;
+}
+
+/* Paragraf w klasie category */
+.category {
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: var(--gray-950);
+  margin: 0;
+  line-height: 150%;
+  letter-spacing: 0;
+  background-color: var(--yellow);
+  border: solid;
+  border-color: var(--yellow);
+  border-width: 1px;
+  padding: 5px 15px;
+  border-radius: 5px;
+}
+
+/* Cała klasa date, która zawiera paragraf published */
+.date {
+  align-self: flex-start;
+  padding-top: 5px;
+  margin-top: 10px;
+}
+
+/* Paragraf w klasie published */
+.published {
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--gray-950);
+  margin: 0;
+  line-height: 150%;
+  letter-spacing: 0;
+}
+
+/*Nagłówek h1 w klasie title, który zawiera link do artykułu*/
+h1 {
+  align-self: flex-start;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--gray-950);
+  margin: 0;
+  line-height: 150%;
+  letter-spacing: 0;
+  padding-top: 10px;
+}
+
+/* Link w nagłówku h1 */
+h1 a {
+  text-decoration: none;
+  color: var(--gray-950);
+}
+
+/* Link w nagłówku h1 po najechaniu myszką */
+a:hover {
+  color: var(--yellow);
+}
+
+/* Link w nagłówku h1 po kliknięciu */
+a:focus-visible {
+  outline: 2px solid var(--grey-950);
+  outline-offset: 2px;
+  color: var(--yellow);
+}
+
+/* Cała klasa description, która zawiera paragraf description */
+.description {
+  align-self: flex-start;
+  padding-top: 10px;
+  margin-top: 5px;
+}
+
+/* Paragraf w klasie description */
+p {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  margin: 0;
+  line-height: 150%;
+  letter-spacing: 0;
+}
+
+/* Cała klasa author, która zawiera paragraf author */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  width: 100%;
+}
+
+/* Ustawienia avataru autora */
+.avatar {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+}
+
+/* Paragraf w klasie name */
+.name {
+  font-weight: 800;
+  font-size: 12px;
+  color: var(--gray-950);
+}
