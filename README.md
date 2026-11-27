@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution](https://github.com/KarolMazurkiewicz/blog-preview-card)
+- Live Site URL: [Live](https://jazzy-otter-3e7a84.netlify.app)
 
 ## My process
 
